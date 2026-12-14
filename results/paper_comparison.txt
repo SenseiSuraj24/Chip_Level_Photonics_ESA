@@ -1,0 +1,29 @@
+quantity                                 paper                    computed
+Sec 5.1  r_eff at phi2=0.3               0.921                    0.921
+Sec 5.1  F_max, <F>                      592.9, 12.2              592.9, 12.2
+Sec 3.2  best single-pass F_c            0.853553                 0.853553
+Prop 3   identity error                  3e-16                    5e-16
+Sec 4.3  Eq.(11) error                   3e-8                     3e-08
+Sec 4.3  F_c over grids                  0.99953-0.99962          0.99953-0.99962
+Sec 4.3  loss over grids (dB)            0.32-0.35                0.32-0.35
+Sec 5.2  spot powers                     .237 .248 .236 .249      .237 .248 .236 .249
+Tab II   ideal G(0), G(pi/4)             671.6, 1208.2            671.6, 1208.2
+Tab II   folded F_c, L_c, F, ret         0.9996 0.32 51.7 7.7%    0.9996 0.32 51.7 7.7%
+Tab II   pair F_c, L_c, F, ret           0.9998 0.39 36.7 3.0%    0.9998 0.39 36.7 3.0%
+Tab II   uniform aG F, ret               44.6 6.6%                44.6 6.6%
+Tab III  rho=0.98 L50 ratio L90 Eq12     0.085 0.49 0.011 0.074   0.085 0.49 0.011 0.074
+Tab III  rho=0.99 L50 ratio L90 Eq12     0.041 0.47 0.005 0.036   0.041 0.47 0.005 0.036
+Tab III  rho=0.995 L50 ratio L90 Eq12    0.020 0.46 0.003 0.018   0.020 0.45 0.003 0.018
+Sec 5.3  F_c at 1.58 um, ret             0.998 22%                0.998 22% of nominal
+Sec 5.3  loss at 1.58 um (dB)            0.88                     0.88
+Sec 5.3  ret at dW=-/+100 nm             47%, 16%                 3.6%, 1.2% of ideal -> 47%, 15% of nominal
+Sec 5.3  ret at dL=+5 um                 18%                      18% of nominal
+Sec 5.3  peak retained, at um            10.7% 1.555              10.7% 1.555
+Sec 5.3  window, interpolated            1.542-1.572              1.542-1.572
+Sec 5.3  window, solved directly         1.542-1.572              1.5418-1.5708
+Sec 4.2  F_c, three nominal phases       (not stated)             0.9983, ret 8.55%
+Sec 5.4  folded ret, eps 1e-2..1e-4      7.66-7.70%               7.66-7.70%
+Sec 5.4  L50 over eps (dB)               0.041                    0.0409 0.0410 0.0410
+Sec 5.5  bridge-phase gain range         1.67-2.11                1.49-2.05
+Sec 5.5  pair coin F at 0, pi/4          36.5, 36.7 (see note)    36.5, 36.7
+Sec 5.6  Michelson + GT F_safe           4869                     4869
